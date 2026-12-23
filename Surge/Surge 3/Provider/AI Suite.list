@@ -101,7 +101,11 @@ DOMAIN-SUFFIX,generativeai.google
 DOMAIN,ai.google.dev
 DOMAIN,alkalicore-pa.clients6.google.com
 DOMAIN,waa-pa.clients6.google.com
-
+DOMAIN,daily-cloudcode-pa.googleapis.com
+DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com
+DOMAIN,cloudcode-pa.googleapis.com
+DOMAIN,aicode.googleapis.com
+    
 # > Google DeepMind
 DOMAIN-SUFFIX,deepmind.com
 DOMAIN-SUFFIX,deepmind.google
