@@ -151,8 +151,12 @@ domain_set:
   # > Google AI Studio
   - ai.google.dev
   - alkalicore-pa.clients6.google.com
-  - waa-pa.clients6.google.com
-
+  - waa-pa.clients6.google.com  
+  - daily-cloudcode-pa.googleapis.com
+  - daily-cloudcode-pa.sandbox.googleapis.com
+  - cloudcode-pa.googleapis.com
+  - aicode.googleapis.com
+  
   # > Siri
   - amp-api.apps.apple.com
   - apple-relay.apple.com
